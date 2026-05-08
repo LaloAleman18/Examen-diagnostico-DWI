@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "nombre": "Laptop Lenovo IdeaPad",
+    "descripcion": "Laptop para actividades escolares y de oficina.",
+    "categoria": "Tecnología",
+    "precio": 12500,
+    "stock": 8,
+    "proveedor": "Lenovo México",
+    "creadoEn": "2026-05-07T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "nombre": "Mouse inalámbrico",
+    "descripcion": "Mouse ergonómico con conexión USB.",
+    "categoria": "Accesorios",
+    "precio": 250,
+    "stock": 30,
+    "proveedor": "Logitech",
+    "creadoEn": "2026-05-07T00:00:00.000Z"
+  }
+]
